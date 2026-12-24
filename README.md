@@ -36,9 +36,19 @@ Hamdard University, Pakistan
 ## 🚀 Featured Projects
 
 ### 1. Fake News Detection with Explainable AI
-An AI-powered application focused on fake news detection and explainability.
+**Final Year Project | Hamdard University | 2025–2026**
 
-Technologies: Python, Machine Learning, SHAP, LIME, FastAPI, Next.js.
+A collaborative AI project designed to detect potentially fake news and make model predictions more understandable through Explainable AI techniques.
+
+**Key Technologies:**
+- Python, Machine Learning & NLP
+- Explainable AI (SHAP and LIME)
+- FastAPI and Next.js
+- Groq LLM integration
+
+**Project Links:**
+- [GitHub Repository](https://github.com/stellafakenews-create/FakeNewsDetection)
+- [Live Application](https://fake-news-detection-roan.vercel.app/)
 
 ### 2. Document-Based RAG AI Assistant
 A document question-answering application using Retrieval-Augmented Generation.
